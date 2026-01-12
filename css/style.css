@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.4s;
+}
+
+/* ===== THEMES ===== */
+body.dark {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+body.light {
+    background: linear-gradient(135deg, #eaf1ff, #9abef1);
+}
+
+/* ===== THEME BUTTON ===== */
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: white;
+}
+
+body.light .theme-toggle {
+    color: #333;
+}
+
+/* ===== LOGIN CARD ===== */
+.login-container {
+    width: 100%;
+    max-width: 350px;
+    padding: 30px;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+/* ===== ICON ===== */
+.icon {
+    width: 80px;
+    height: 80px;
+    border: 2px solid #4fc3f7;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+}
+
+.icon i {
+    font-size: 32px;
+    color: #4fc3f7;
+}
+
+/* ===== INPUTS ===== */
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.input-group i {
+    margin-right: 10px;
+    color: #4fc3f7;
+}
+
+.input-group input {
+    background: none;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+}
+
+.input-group input::placeholder {
+    color: #ccc;
+}
+
+/* ===== ERROR ===== */
+.error {
+    color: #e65454;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* ===== OPTIONS ===== */
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin: 10px 0 20px;
+}
+
+.options a {
+    color: #4fc3f7;
+    text-decoration: none;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ===== LIGHT MODE ADJUSTS ===== */
+body.light .login-container {
+    color: #333;
+}
+
+body.light .input-group {
+    background: rgba(255, 255, 255, 0.6);
+}
+
+body.light input {
+    color: #333;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+    .login-container {
+        margin: 20px;
+        padding: 25px;
+    }
+}
